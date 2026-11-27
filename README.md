@@ -51,3 +51,5 @@ cross-runway stagger, no operation inside a closure window, served + unserved = 
 ## Simplifications (state these in the report)
 Illustrative separation values, not real ICAO tables; no taxiway/gate model; runway-mode is mixed
 for all runways; a committed slot is not re-optimised (frozen-sequence assumption, as in real AMAN/DMAN).
+
+AWS CODE - CJHZGP
